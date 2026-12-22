@@ -35,7 +35,7 @@ Data is stored in a secured database on infrastructure operated by third-party s
 
 ## Data deletion
 
-Server admins can remove most data with bot commands (for example turning off welcome messages or holiday greetings, or deleting tags and feeds). When the bot is removed from a server, that server's data is marked and may be deleted. Users who want their data deleted, or want to know what is stored about them, can contact us through the support server. We will respond as soon as possible.
+Server admins can remove most data with bot commands (for example turning off welcome messages or holiday greetings, or deleting tags and feeds). When the bot is removed from a server, that server's data is deleted automatically after 30 days. Members can view and delete their own data at any time with the /mydata command. Users who need help with a data request can also contact us through the support server, and we will respond as soon as possible.
 
 ## Children
 
