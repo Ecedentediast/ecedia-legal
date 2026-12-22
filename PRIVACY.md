@@ -8,10 +8,10 @@ The bot only stores data needed by the features enabled in a server. This consis
 
 | Category | What is stored |
 | --- | --- |
-| Server settings | Server ID, language, channel and role IDs for welcome, logs, tickets, levels, suggestions, starboard, birthdays and holiday greetings; on/off status of automatic filters (anti-spam, anti-invite, anti-link, and similar); welcome and goodbye message text |
+| Server settings | Server ID, language, channel and role IDs for welcome, logs, tickets, levels, suggestions, starboard, birthdays and holiday greetings; on/off status of automatic filters (anti-spam, anti-invite, anti-link, and similar); welcome, welcome DM and goodbye message text, welcome card background image URL; anti-nuke settings and whitelist |
 | Moderation | Warnings and cases: target ID, moderator ID, action type, reason, time; temporary punishments and their expiry time; list of banned words |
-| Levels and economy | User ID per server, XP, level, counted message total, balance, daily streak |
-| Tickets | Ticket channel ID, opener ID, category, status |
+| Levels and economy | User ID per server, XP, level, counted message total, balance, daily streak; server shop items, inventory; minigame wins, losses and points |
+| Tickets | Ticket channel ID, opener ID, category, status, priority, answers to ticket form questions, rating, close time; form questions set by admins |
 | Giveaways and suggestions | Prize, end time, entrants, winners; suggestion text, votes, status |
 | Reminders | Reminder text, time, creator ID |
 | Birthdays | Day and month only, no birth year |
@@ -31,7 +31,7 @@ Data is used only to run bot features in the server where they are enabled: show
 
 ## Storage and third parties
 
-Data is stored in a secured database on infrastructure operated by third-party service providers. The bot communicates with the Discord API and, when the related features are enabled, with YouTube, Twitch and bot list services. Those parties have their own privacy policies.
+Data is stored in a secured database on infrastructure operated by third-party service providers. The bot communicates with the Discord API and, when the related features are enabled, with YouTube, Twitch, Roblox (public lookups only, using the ID or username you type) and bot list services. Those parties have their own privacy policies.
 
 ## Data deletion
 
